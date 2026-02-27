@@ -1,0 +1,81 @@
+@import "tailwindcss";
+
+@theme {
+  /* Spotify color scheme */
+  --color-spotify-black: #000000;
+  --color-spotify-dark: #121212;
+  --color-spotify-gray: #181818;
+  --color-spotify-light-gray: #282828;
+  --color-spotify-elevated-base: #242424;
+  --color-spotify-elevated-highlight: #2a2a2a;
+  --color-spotify-green: #1db954;
+  --color-spotify-green-hover: #1ed760;
+  --color-spotify-white: #ffffff;
+  --color-spotify-text: #b3b3b3;
+  --color-spotify-text-bright: #ffffff;
+  --color-music-primary: #1db954;
+  --color-music-secondary: #764ba2;
+}
+
+/* Remove default margins and padding */
+* {
+  margin: 0;
+  /* padding: 0; */
+  box-sizing: border-box;
+}
+
+html, body {
+  width: 100%;
+  height: 100%;
+  font-family: 'Circular', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  background-color: #000000;
+}
+
+#root {
+  width: 100%;
+  height: 100%;
+}
+
+/* Custom scrollbar for Spotify-like experience */
+::-webkit-scrollbar {
+  width: 12px;
+}
+
+::-webkit-scrollbar-track {
+  background: #121212;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #535353;
+  border-radius: 6px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #727272;
+}
+
+/* Remove link underlines globally */
+a {
+  text-decoration: none;
+}
+
+/* Custom utilities */
+
+/* Search bar styles are handled entirely via Tailwind utility classes in Header.tsx */
+
+.line-clamp-1 {
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 1;
+  line-clamp: 1;
+}
+
+.line-clamp-2 {
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+}
+
